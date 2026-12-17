@@ -7,8 +7,11 @@ LOPSUM = (
 
 
 class CardsMaker(BotPlugin):
+    """Tester for Errbot cards feature."""
+
     @botcmd
     def cards(self, msg, args):
+        """Send test cards demonstrating all card rendering options."""
         self.send_card(body="Body Only", in_reply_to=msg)
         self.send_card(title="Title + Body", body=LOPSUM, in_reply_to=msg)
         self.send_card(
