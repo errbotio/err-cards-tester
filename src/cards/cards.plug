@@ -7,3 +7,6 @@ Description = testing cards and cards templates
 
 [Python]
 Version = 3
+
+[Errbot]
+min = 6.1.0
